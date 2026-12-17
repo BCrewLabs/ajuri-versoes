@@ -1,0 +1,39 @@
+name: Contar um problema
+description: Algo não funcionou como deveria no Ajuri.
+title: "[Problema] "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contar. Quanto mais detalhes, mais rápido a gente resolve.
+        **Não mande senhas, tokens nem dados de clientes.**
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: Conte com as suas palavras. Uma foto da tela ajuda muito (é só arrastar para cá).
+    validations:
+      required: true
+  - type: textarea
+    id: esperava
+    attributes:
+      label: O que você esperava que acontecesse?
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Computador
+      options: [Windows 11, Windows 10, Mac]
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Ajuri
+      description: Está em Configurações › Versão do Ajuri.
+      placeholder: ex.: 0.2.0
+  - type: dropdown
+    id: ia
+    attributes:
+      label: Qual IA você usa?
+      options: [Claude, ChatGPT, As duas, Não sei]

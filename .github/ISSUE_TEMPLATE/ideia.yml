@@ -1,0 +1,17 @@
+name: Sugerir uma ideia
+description: Algo que deixaria o Ajuri mais útil no seu dia a dia.
+title: "[Ideia] "
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      description: Conte o trabalho que você quer que a sua equipe faça, ou o que facilitaria a sua vida.
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Sua área
+      placeholder: ex.: frotas, advocacia, clínica, contabilidade
