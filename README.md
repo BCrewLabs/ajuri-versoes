@@ -52,6 +52,9 @@ Para quem tem um trabalho que **se repete, usa arquivos e toma horas** toda sema
 | 🩺 **Clínicas** | Cartas de encaminhamento e orientações em linguagem simples | Cartas e orientações prontas para revisar e assinar |
 | 💻 **Gestão de TI** | Relatório semanal de chamados, avisos de manutenção | O relatório com os gargalos e o aviso pronto |
 | 📒 **Contabilidade** | Conciliar extratos com lançamentos | A lista de diferenças e cobranças para aprovar |
+| 📦 **Armazém** | Ler os e-mails de fornecedores e transportadoras, acompanhar entregas | A planilha de entregas do dia e o aviso do que atrasou |
+| 🧰 **Almoxarifado** | Ler e responder chamados, relatório da semana | Os chamados por urgência e prazo, respostas rascunhadas e o relatório em PDF |
+| 🍔 **Loja de fast food** | Escala, estoque, reclamações, regras da vigilância sanitária | O cruzamento de estoque e vendas e as regras pesquisadas na web, com as fontes |
 
 ## Como funciona
 
@@ -69,6 +72,32 @@ Para quem tem um trabalho que **se repete, usa arquivos e toma horas** toda sema
 </table>
 
 <p align="center"><img src="imagens/pedido.png" alt="Um pedido em cinco passos: você pede, o Arandu leva à Oca certa, a equipe trabalha, o resultado chega e a correção vira lição" width="900"></p>
+
+## Todo o poder da sua IA
+
+O Ajuri não limita a sua IA: ele prepara tudo o que ela precisa e mostra o que dá para usar.
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/sabe-fazer.png" alt="O cartão O que esta Oca sabe fazer, com o que está ligado e o botão Ligar"></td>
+    <td width="50%"><img src="imagens/ligar-email.png" alt="Ligar o e-mail pela conexão da própria IA, em três passos"></td>
+  </tr>
+  <tr>
+    <td><b>O que esta Oca sabe fazer.</b> Imagens em PNG, gráficos, Excel, Word, PDF e PowerPoint de verdade, pesquisa na internet com as fontes, e-mail, agenda e chamados. O que dá para ligar aparece com um botão <b>Ligar</b>.</td>
+    <td><b>O e-mail pela sua própria IA.</b> Conecte o Gmail ou o Outlook no Claude ou no ChatGPT, como você já faz no chat, e toque em <b>Já conectei</b>. O Ajuri não pede senha nem guarda nada da sua conta.</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/proposta.png" alt="A Oca propõe uma rotina com um morador responsável"></td>
+    <td><img src="imagens/ideias.png" alt="Ideias da Oca: a Tainá sugere o que melhorar ou automatizar"></td>
+  </tr>
+  <tr>
+    <td><b>Conte o processo, a Oca propõe.</b> "Todo dia eu leio os e-mails... os do financeiro têm prioridade." A Oca devolve uma rotina pronta, com horário, ferramenta e um morador responsável. Um toque em <b>Pode começar</b> e ela roda sozinha.</td>
+    <td><b>Ideias da Oca.</b> A Tainá, moradora das ideias, olha o que acontece na Oca e aparece com "Ó, você pode fazer isso": melhorar, criar ou automatizar um processo.</td>
+  </tr>
+</table>
+
+<p align="center"><img src="imagens/posso-fazer.png" alt="O cartão Posso fazer? antes de responder um chamado" width="900"></p>
+<p align="center"><sub><b>Posso fazer?</b> Ler, pesquisar e rascunhar a equipe faz sozinha. Responder ou fechar um chamado, só com o seu ok.</sub></p>
 
 ## Instalar
 
@@ -98,7 +127,8 @@ Quando sair uma versão nova, o próprio Ajuri avisa. Basta um toque em **Atuali
 
 - **A IA é a sua.** Cada pedido vai direto da sua máquina para a sua conta do Claude ou do ChatGPT. Nada passa por um servidor do Ajuri.
 - **Guardado no seu Google Drive.** As equipes, as cartas e as lições ficam numa pasta *Ajuri* do seu Drive, e o Ajuri só enxerga o que ele mesmo criou lá.
-- **Nada sai sem você.** As equipes trabalham só dentro da pasta delas. Antes de enviar, apagar ou compartilhar qualquer coisa, o Ajuri pergunta.
+- **Nada sai sem você.** As equipes trabalham só dentro da pasta delas. E-mail elas leem e deixam a resposta pronta: quem envia é você. Antes de responder um chamado, apagar ou compartilhar qualquer coisa, o Ajuri pergunta.
+- **E-mail e agenda pela sua IA.** Eles entram pela conexão que você mesmo faz no Claude ou no ChatGPT. O Ajuri não guarda senha nem chave do seu e-mail.
 - **Sem prisão.** Cada equipe é uma pasta comum, com tudo escrito em texto. Ela continua funcionando mesmo fora do Ajuri.
 
 ## Perguntas frequentes
@@ -111,6 +141,11 @@ Quando sair uma versão nova, o próprio Ajuri avisa. Basta um toque em **Atuali
 <details>
 <summary><b>Quanto custa?</b></summary>
 <br>O Ajuri usa a assinatura de IA que você já tem. O app mostra quanto dela já foi usado (o <i>Fôlego</i>), e cada equipe pode ter um limite por semana.
+</details>
+
+<details>
+<summary><b>Como a equipe lê o meu e-mail?</b></summary>
+<br>Pela sua própria IA. No Claude, conecte o Gmail ou o Outlook em <i>Personalizar › Conectores</i>; no ChatGPT, nos apps da sua conta. Depois, na Oca, toque em <b>Ligar o e-mail</b> e em <b>Já conectei</b>. Só as Ocas em que você ligou o e-mail usam a conexão.
 </details>
 
 <details>
