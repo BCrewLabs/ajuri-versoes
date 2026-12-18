@@ -101,7 +101,7 @@ O Ajuri não limita a sua IA: ele prepara tudo o que ela precisa e mostra o que 
 
 ## Instalar
 
-**Antes:** você precisa de uma assinatura de IA, **Claude** (Pro ou Max) ou **ChatGPT** (Plus ou Pro), e de uma conta do Google. O Ajuri usa essa assinatura, sem custo a mais.
+**Antes:** você precisa de uma assinatura de IA, **Claude** (Pro ou Max) ou **ChatGPT** (Plus ou Pro), e de uma conta do Google ou da Microsoft (a que você já usa). O Ajuri usa essa assinatura, sem custo a mais.
 
 <details open>
 <summary><b>Windows</b> (10 ou 11)</summary>
@@ -126,7 +126,7 @@ Quando sair uma versão nova, o próprio Ajuri avisa. Basta um toque em **Atuali
 ## Seus dados são seus
 
 - **A IA é a sua.** Cada pedido vai direto da sua máquina para a sua conta do Claude ou do ChatGPT. Nada passa por um servidor do Ajuri.
-- **Guardado no seu Google Drive.** As equipes, as cartas e as lições ficam numa pasta *Ajuri* do seu Drive, e o Ajuri só enxerga o que ele mesmo criou lá.
+- **Guardado no seu Google Drive ou OneDrive.** As equipes, as cartas e as lições ficam numa pasta *Ajuri* da sua conta, e o Ajuri só enxerga o que ele mesmo criou lá. Detalhes na [política de privacidade](PRIVACIDADE.md).
 - **Nada sai sem você.** As equipes trabalham só dentro da pasta delas. E-mail elas leem e deixam a resposta pronta: quem envia é você. Antes de responder um chamado, apagar ou compartilhar qualquer coisa, o Ajuri pergunta.
 - **E-mail e agenda pela sua IA.** Eles entram pela conexão que você mesmo faz no Claude ou no ChatGPT. O Ajuri não guarda senha nem chave do seu e-mail.
 - **Sem prisão.** Cada equipe é uma pasta comum, com tudo escrito em texto. Ela continua funcionando mesmo fora do Ajuri.
